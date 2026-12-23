@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Teaching | Namyeon Lee</title>
+
+  <meta
+    name="description"
+    content="Teaching - Namyeon Lee, Assistant Professor of Public Relations at UNC Pembroke"
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="icon" href="img/favicon.ico" />
+
+  <style>
+    :root {
+      --bg-color: #ffffff;
+      --text-color: #222222;
+      --accent-color: #000000;
+      --link-color: #0066cc;
+      --link-hover: #0b5bd3;
+      --border-color: #dddddd;
+      --muted: #777777;
+      --card-bg: #fafafa;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-color: #1a1a1a;
+        --text-color: #eeeeee;
+        --accent-color: #ffffff;
+        --link-color: #8ab4f8;
+        --link-hover: #aecbfa;
+        --border-color: #444444;
+        --muted: #aaaaaa;
+        --card-bg: #222222;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+      padding: 2rem 1rem;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 680px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: .2rem 0;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      margin-top: 2rem;
+      margin-bottom: .8rem;
+      color: var(--accent-color);
+    }
+
+    h3 {
+      font-size: 1rem;
+      margin: 0 0 .25rem;
+    }
+
+    a {
+      color: var(--link-color);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus {
+      color: var(--link-hover);
+      text-decoration: underline;
+    }
+
+    /* Navigation */
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .5rem;
+      margin-top: 1.5rem;
+    }
+
+    .links a {
+      padding: .35rem .6rem;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-weight: 500;
+      transition:
+        background-color .2s ease,
+        border-color .2s ease;
+    }
+
+    .links a:hover {
+      background-color: var(--border-color);
+    }
+
+    /* Quote */
+
+    .quote {
+      max-width: 520px;
+      margin: 2.5rem auto 2.8rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.8;
+      font-style: italic;
+    }
+
+    .quote-author {
+      display: block;
+      margin-top: .6rem;
+      font-size: .9rem;
+      font-style: normal;
+    }
+
+    /* Sections (philosophy, courses, activities) */
+
+    .section {
+      max-width: 520px;
+      margin: 0 auto;
+      font-size: .95rem;
+    }
+
+    .section p {
+      margin: 0;
+    }
+
+    .section .group-label {
+      margin: 1.5rem 0 .2rem;
+      font-size: .78rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* Courses */
+
+    .course {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: .2rem 1.2rem;
+      padding: .7rem 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .course:last-child,
+    .course:has(+ .group-label) {
+      border-bottom: none;
+    }
+
+    .course p {
+      color: var(--muted);
+    }
+
+    .course .meta {
+      text-align: right;
+      font-size: .82rem;
+      white-space: nowrap;
+      padding-top: .12rem;
+    }
+
+    /* Activities */
+
+    .activity {
+      border-left: 2px solid var(--border-color);
+      padding: .1rem 0 .1rem .9rem;
+      margin: .9rem 0;
+    }
+
+    .activity p {
+      color: var(--muted);
+    }
+
+    /* Footer */
+
+    .tmi {
+      margin-top: 1.4rem;
+      font-size: .9rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    footer {
+      margin-top: 1.5rem;
+      font-size: .85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* Mobile */
+
+    @media (max-width: 480px) {
+      .quote,
+      .section {
+        max-width: 100%;
+      }
+
+      .course {
+        grid-template-columns: 1fr;
+      }
+
+      .course .meta {
+        text-align: left;
+        white-space: normal;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <h1>Teaching</h1>
+
+    <!-- Navigation -->
+
+    <nav class="links" aria-label="Primary">
+
+      <a href="index.html">Home</a>
+
+      <a
+        href="Namyeon_Lee_CV.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        CV
+      </a>
+
+      <a href="teaching.html">Teaching</a>
+
+      <a href="research.html">Research</a>
+
+      <a
+        href="https://scholar.google.com/citations?user=e9AxEE4AAAAJ&hl=en"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Google Scholar
+      </a>
+
+    </nav>
+
+    <!-- Quote -->
+
+    <section class="quote">
+
+      “You teach me, I forget. You show me, I remember.
+      You involve me, I understand.”
+
+      <span class="quote-author">
+        — E. O. Wilson
+      </span>
+
+    </section>
+
+    <!-- Teaching Philosophy -->
+
+    <section class="section">
+
+      <h2>Teaching Philosophy</h2>
+
+      <p>
+        I believe students learn communication best by doing
+        the work of the field. In my courses, theory and
+        research methods are tools that students use on real
+        problems: they run focus groups for community clients,
+        design and test their own survey questions, and defend
+        their decisions in real crisis cases. I design
+        assignments that ask for judgment, not memorized
+        answers, so that students leave able to explain why a
+        communication choice works.
+      </p>
+
+    </section>
+
+    <!-- Courses -->
+
+    <section class="section">
+
+      <h2>Courses</h2>
+
+      <p class="group-label">University of North Carolina at Pembroke</p>
+
+      <div class="course">
+
+        <div>
+          <h3>Introduction to Public Relations</h3>
+          <p>
+            The history, core principles, and ethics of public relations, and how PR works in business, government, and nonprofit organizations.
+          </p>
+        </div>
+
+        <div class="meta">
+          PRE 2200<br />
+          Fall 2021 to Fall 2026
+        </div>
+
+      </div>
+
+      <div class="course">
+
+        <div>
+          <h3>Social Media for Public Relations</h3>
+          <p>
+            How organizations use social media to reach their audiences. Student teams analyze a real organization and develop a strategy and sample content for it.
+          </p>
+        </div>
+
+        <div class="meta">
+          PRE 3600<br />
+          Spring 2022 to Fall 2026
+        </div>
+
+      </div>
+
+      <div class="course">
+
+        <div>
+          <h3>Public Relations Case Studies</h3>
+          <p>
+            Real cases in media relations, community affairs, and crisis communication, with emphasis on judgment under uncertainty and the trade-offs in each decision.
+          </p>
+        </div>
+
+        <div class="meta">
+          PRE 4090<br />
+          Fall 2021 to Spring 2026
+        </div>
+
+      </div>
+
+      <div class="course">
+
+        <div>
+          <h3>Public Relations Campaigns</h3>
+          <p>
+            The service-learning capstone of the public relations track. Students develop a complete campaign for a real client, from research and strategy to creative work and evaluation.
+          </p>
+        </div>
+
+        <div class="meta">
+          PRE 4600<br />
+          Fall 2023 to Spring 2026
+        </div>
+
+      </div>
+
+      <div class="course">
+
+        <div>
+          <h3>Mass Communication Theory and Research</h3>
+          <p>
+            Social scientific theories of mass communication and the methods used to study it, including surveys, experiments, content analysis, and focus groups.
+          </p>
+        </div>
+
+        <div class="meta">
+          MCM 4360<br />
+          Fall 2021 to Fall 2026
+        </div>
+
+      </div>
+
+      <div class="course">
+
+        <div>
+          <h3>Publication Design</h3>
+          <p>
+            Publication design as a strategic function of public relations: how layout, typography, and imagery shape meaning, credibility, and persuasion.
+          </p>
+        </div>
+
+        <div class="meta">
+          PRE 3450<br />
+          Spring 2026
+        </div>
+
+      </div>
+
+      <p class="group-label">University of Missouri</p>
+
+      <div class="course">
+
+        <div>
+          <h3>Psychology of Advertising</h3>
+        </div>
+
+        <div class="meta">
+          JOUR 4236/7236<br />
+          Spring 2021
+        </div>
+
+      </div>
+
+      <div class="course">
+
+        <div>
+          <h3>Research Methods in Strategic Communication</h3>
+        </div>
+
+        <div class="meta">
+          JOUR 4952<br />
+          Fall 2019
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Selected Assignments and Activities -->
+
+    <section class="section">
+
+      <h2>Selected Assignments and Activities</h2>
+
+      <p class="group-label">Mass Communication Theory and Research</p>
+
+      <div class="activity">
+        <h3>Deconstructing a Research Paper</h3>
+        <p>
+          Students take apart a published study: its research question, theory, method, findings, and limitations. They then review a classmate&rsquo;s analysis before writing their first paper.
+        </p>
+      </div>
+
+      <div class="activity">
+        <h3>Blue Book Essay</h3>
+        <p>
+          A handwritten in-class essay. Students choose a current media topic, such as de-influencing or doomscrolling, then define the concept, propose two ways to measure it, write a research question, and choose a method.
+        </p>
+      </div>
+
+      <div class="activity">
+        <h3>AI-Simulated Survey</h3>
+        <p>
+          Students write survey questions at four levels of measurement and ask a generative AI tool to answer as different respondents. They then evaluate how realistic and how biased the simulated data are.
+        </p>
+      </div>
+
+      <p class="group-label">Public Relations Campaigns</p>
+
+      <div class="activity">
+        <h3>Client Campaign Plan Book</h3>
+        <p>
+          Each semester, students produce a full campaign plan book for a real client. Recent clients include Hope Alive and the Museum of the Southeast American Indian.
+        </p>
+      </div>
+
+      <div class="activity">
+        <h3>Focus Group Research</h3>
+        <p>
+          Students write their own focus group questions, revise them after instructor feedback, and run the sessions to learn what the client&rsquo;s audience thinks.
+        </p>
+      </div>
+
+      <p class="group-label">Public Relations Case Studies</p>
+
+      <div class="activity">
+        <h3>PR War Room Diary</h3>
+        <p>
+          For the final exam, students act as the PR lead during a real crisis or rebrand. They write dated diary entries that explain each decision and who it affects, and record a short video in their own words.
+        </p>
+      </div>
+
+      <p class="group-label">Publication Design</p>
+
+      <div class="activity">
+        <h3>Tri-Fold Brochure</h3>
+        <p>
+          In a two-day lab, students design a print-ready brochure for a fictional Pembroke coffee shop. They sketch all six panels by hand first, then build the layout from fixed copy and brand guidelines.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <div class="tmi">💙</div>
+
+    <footer>
+      &copy; <span id="year"></span> Namyeon Lee
+    </footer>
+
+  </main>
+
+  <script>
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
